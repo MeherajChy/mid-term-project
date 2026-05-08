@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Number Base Converter</title>
+    <meta name="description" content="A premium, real-time number base converter supporting Decimal, Binary, and Hexadecimal conversions with a modern glassmorphic interface.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="container">
+        <header class="app-header">
+            <div class="logo-icon">
+                <i class="fa-solid fa-arrows-rotate"></i>
+            </div>
+            <h1>Base Converter</h1>
+            <p>Real-time Decimal, Binary & Hexadecimal conversion</p>
+        </header>
+
+        <div class="converter-card">
+            
+            <!-- Decimal Input Group -->
+            <div class="input-group">
+                <label for="decimal-input">
+                    <span class="base-badge dec-badge">DEC</span> Decimal (Base 10)
+                </label>
+                <div class="input-wrapper">
+                    <input type="text" id="decimal-input" placeholder="0" autocomplete="off">
+                    <button class="copy-btn" data-target="decimal-input" aria-label="Copy Decimal">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+                <span class="error-msg" id="dec-error">Invalid decimal number</span>
+            </div>
+
+            <!-- Binary Input Group -->
+            <div class="input-group">
+                <label for="binary-input">
+                    <span class="base-badge bin-badge">BIN</span> Binary (Base 2)
+                </label>
+                <div class="input-wrapper">
+                    <input type="text" id="binary-input" placeholder="0" autocomplete="off">
+                    <button class="copy-btn" data-target="binary-input" aria-label="Copy Binary">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+                <span class="error-msg" id="bin-error">Invalid binary number</span>
+            </div>
+
+            <!-- Hexadecimal Input Group -->
+            <div class="input-group">
+                <label for="hex-input">
+                    <span class="base-badge hex-badge">HEX</span> Hexadecimal (Base 16)
+                </label>
+                <div class="input-wrapper">
+                    <input type="text" id="hex-input" placeholder="0" autocomplete="off">
+                    <button class="copy-btn" data-target="hex-input" aria-label="Copy Hexadecimal">
+                        <i class="fa-regular fa-copy"></i>
+                    </button>
+                </div>
+                <span class="error-msg" id="hex-error">Invalid hexadecimal number</span>
+            </div>
+
+        </div>
+        
+        <div class="toast-notification" id="toast">
+            <i class="fa-solid fa-check-circle"></i> Copied to clipboard!
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
